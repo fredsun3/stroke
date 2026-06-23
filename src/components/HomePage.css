@@ -1,0 +1,139 @@
+.home-page { padding-bottom: 20px; }
+
+.hero {
+  background: linear-gradient(135deg, #1565c0 0%, #00897b 100%);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 8px;
+}
+
+.hero h2 {
+  font-size: 1.5rem;
+  font-weight: normal;
+  opacity: 0.9;
+  margin-bottom: 4px;
+}
+
+.hero > p, .hero-content > p {
+  font-size: 1.1rem;
+  opacity: 0.85;
+}
+
+.hero-desc {
+  margin-top: 12px;
+  font-size: 0.95rem;
+  opacity: 0.8;
+}
+
+.hero-btn {
+  margin-top: 20px;
+  background: white;
+  color: #1565c0;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 30px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.hero-btn:hover { transform: scale(1.05); }
+
+.section { margin: 40px 0; }
+
+.disease-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  text-align: center;
+}
+.disease-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.disease-icon { font-size: 3rem; margin-bottom: 12px; }
+
+.disease-card h3 {
+  font-size: 1.4rem;
+  color: #263238;
+  margin-bottom: 4px;
+}
+
+.disease-subtitle {
+  color: #78909c;
+  font-size: 0.85rem;
+  margin-bottom: 12px;
+}
+
+.disease-desc {
+  color: #546e7a;
+  font-size: 0.9rem;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.disease-stat {
+  display: inline-block;
+  color: white;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.tips-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.tip-card {
+  background: white;
+  border-radius: 10px;
+  padding: 16px 20px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.06);
+}
+
+.tip-icon { font-size: 2rem; }
+
+.tip-card strong {
+  display: block;
+  color: #263238;
+  margin-bottom: 2px;
+}
+
+.tip-card p {
+  color: #78909c;
+  font-size: 0.85rem;
+  margin: 0;
+}
+
+.emergency-banner {
+  background: linear-gradient(135deg, #c62828, #e53935);
+  color: white;
+  border-radius: 12px;
+  padding: 24px 30px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+.emergency-banner:hover { transform: scale(1.01); }
+
+.emergency-icon { font-size: 3rem; }
+
+.emergency-banner h3 { margin-bottom: 4px; }
+.emergency-banner p { font-size: 0.9rem; opacity: 0.9; }

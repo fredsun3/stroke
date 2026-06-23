@@ -1,0 +1,130 @@
+.aneurysm-overview h3 { color: #6a1b9a; }
+
+.stat-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.stat-card-purple {
+  background: #f3e5f5;
+  border-radius: 10px;
+  padding: 14px 18px;
+  text-align: center;
+  color: #6a1b9a;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.aneurysm-type h4 { color: #6a1b9a; }
+
+.aneurysm-percent {
+  background: #6a1b9a;
+  color: white;
+  padding: 4px 14px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.location-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.location-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.location-bar {
+  flex: 1;
+  height: 28px;
+  background: #f3e5f5;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.location-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #6a1b9a, #ab47bc);
+  border-radius: 14px;
+  transition: width 0.5s;
+}
+
+.location-name {
+  min-width: 120px;
+  font-weight: bold;
+  color: #263238;
+  font-size: 0.9rem;
+}
+
+.location-percent {
+  min-width: 60px;
+  color: #6a1b9a;
+  font-weight: bold;
+}
+
+.ruptured-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.ruptured-card {
+  background: #ffebee;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+}
+
+.ruptured-icon { font-size: 1.3rem; }
+.ruptured-card strong { color: #c62828; }
+.ruptured-card p { color: #546e7a; font-size: 0.9rem; margin-top: 4px; }
+
+.treatment-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  margin-bottom: 16px;
+}
+
+.treatment-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.treatment-header h4 { color: #6a1b9a; font-size: 1.1rem; }
+
+.treatment-num {
+  background: #6a1b9a;
+  color: white;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.treatment-desc { color: #546e7a; line-height: 1.7; margin-bottom: 10px; }
+
+.treatment-suitable {
+  background: #f3e5f5;
+  padding: 8px 14px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  color: #6a1b9a;
+}

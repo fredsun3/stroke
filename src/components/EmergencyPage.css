@@ -1,0 +1,128 @@
+.hotline-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 16px;
+  margin: 20px 0;
+}
+
+.hotline-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  text-align: center;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+  border: 2px solid #c62828;
+}
+
+.hotline-number {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #c62828;
+  margin-bottom: 8px;
+}
+
+.hotline-card h4 { color: #263238; margin-bottom: 6px; }
+.hotline-card p { color: #78909c; font-size: 0.85rem; }
+
+.sub-title {
+  font-size: 1.1rem;
+  margin: 24px 0 12px;
+  padding: 8px 0;
+}
+
+.danger-title { color: #c62828; border-bottom: 2px solid #ffcdd2; }
+.action-title { color: #2e7d32; border-bottom: 2px solid #c8e6c9; }
+.forbid-title { color: #ef6c00; border-bottom: 2px solid #ffe0b2; }
+
+.signs-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sign-item {
+  background: #fff3e0;
+  padding: 10px 16px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.action-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.action-item {
+  background: #e8f5e9;
+  padding: 12px 16px;
+  border-radius: 8px;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.action-num {
+  background: #2e7d32;
+  color: white;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8rem;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.forbid-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.forbid-item {
+  background: #ffebee;
+  padding: 10px 16px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.monitor-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  margin-bottom: 16px;
+}
+
+.monitor-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.monitor-header h4 { color: #1565c0; }
+
+.monitor-freq {
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: bold;
+}
+
+.monitor-row {
+  color: #546e7a;
+  font-size: 0.9rem;
+  padding: 4px 0;
+}
+
+.monitor-row strong { color: #263238; }
